@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --color-brand-beige: #FAF9F6;
+  --color-brand-green: #10B981;
+  --color-brand-green-dark: #059669;
+  --color-brand-dark: #1F2937;
+  --color-brand-olive: #3F4E4F;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-brand-beige text-brand-dark font-sans antialiased;
+  }
+}
